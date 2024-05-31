@@ -2,7 +2,7 @@ Welcome to the dry-roads wiki!
 
 steps : Ref : https://docs.npmjs.com/updating-your-published-package-version-number
 
-* change package.json in dryroads to new version. [ref PR](https://github.com/teachforindia-technology/dry-roads/pull/18) 
+* change code and package.json in dryroads to new version. [ref PR](https://github.com/teachforindia-technology/dry-roads/pull/18) 
 * merge changes to prod (master) branch
 * on any local terminal add user to workspace using command `npm adduser` : This will ask for user name and password - enter values used to login to npm registry
 * switch to gits master branch
